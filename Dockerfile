@@ -1,4 +1,4 @@
-FROM php:8.2.36-fpm-trixie@sha256:a462ef0a159dd469f546238d14f1a06f00d5bd1b4678c8cf3989c88d6a229024 AS base
+FROM php:8.3.38-fpm-trixie@sha256:c24aed77ef82ee05681d34d564b016460f26279537ee15b3ec12e1d795915075 AS base
 
 ENV DEBIAN_FRONTEND="noninteractive"
 
